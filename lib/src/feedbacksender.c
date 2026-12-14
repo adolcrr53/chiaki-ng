@@ -24,7 +24,7 @@
 // the console never sees it and the button stays held. So after the newest history packet,
 // if nothing new is queued, the same packet is sent again with the same sequence number at
 // these offsets (ms after it was sent).
-static const uint64_t feedback_history_tail_ms[] = { 20, 50, 100, 200 };
+static const uint64_t feedback_history_tail_ms[] = { 2, 5, 20, 50, 100, 200 };
 #define FEEDBACK_HISTORY_TAIL_COUNT (sizeof(feedback_history_tail_ms) / sizeof(feedback_history_tail_ms[0]))
 
 static void *feedback_sender_thread_func(void *user);
